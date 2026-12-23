@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "last_checked_utc": "2026-12-23T10:45:21Z",
+  "last_checked_utc": "2026-12-23T17:37:00Z",
   "items": [
     {
       "title": "Three UNLF Cadres Arrested in Separate Operations in Manipur's Imphal East - The Sentinel - of this Land, for its People",
@@ -27,14 +27,6 @@
       "review_status": "unverified_rss_headline"
     },
     {
-      "title": "UNLF (Koireng) cadre arrested in Manipur’s Imphal East - www.thehawk.in",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2l6ejlhNGlabHI2TEpVNzVYTGF6dXoyM1VMVHp5RG1QV1Y2Uk9xSm1SR2dUamRJUnZ3V0RJal96Ry1sNmpnRzk3UmRtOEZSdmlOMlc0cjFTNjBMZ1I0dmNFNWtnNkM5TGxIUjhBM1d0LTZ1azZJQmVqOUZDX05SM05nRXJiZUJiR2NuM2RQN1lWb21rWHJ6SC1EM05VdkpEMmtEYg?oc=5",
-      "source": "www.thehawk.in",
-      "published_at": "2026-12-23T06:38:08Z",
-      "category": "Manipur police arrest security forces",
-      "review_status": "unverified_rss_headline"
-    },
-    {
       "title": "Manipur Drug Crackdown: Woman Cop, Bihar Man Arrested In Separate Busts; 1.5 Kg Brown Sugar Seized - News18",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUEV4U29kaExzNmI2R1llMndIRXYzMXlXYzVjcmxyWUZwN050UEc2Tnh3dnNiVXgwSDk2TjJVVnctaDdaRHliOGEzWUszczZsc2xVQ2JCTmFEb2hnNkJpQ1R3eDd3dGt0aFhZbG9idjgwOGxWWUppVUsyRGYyX3E2YVRkbEc1b3JSYXVWdmRFUWg4eDlfcUliemZPQ0xVbGUzVmN4SWwxSDV4bnJHR0tBOEVjeU5QcWlZNnRQSzBEREJoMDcyanB3TzByaDRGUElWMElGOG5pQWxubHAtV3UteFBVR2NHTUc1?oc=5",
       "source": "News18",
@@ -47,6 +39,14 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2VqTHppSzk4Nk01XzllSmVMeUhpcTRfRW14aDBDc29TVHd6VzVSN3JJUURJVG55djhnZDFLV2FVU0xJemtSVzFDdjVvUmFiQ0cwMjlPc3I2WWJLZ3hncVUzMWVKTGp2cVRSQU9WQlkzN2g5dkJKOEl5UGtJLVdoSmJlWTgyOVhNZ29ZWFQ5Skc1TGFRTWtNMk83U1J2WmlrMEt2cjBNOTVQQlpTZ0dRX0lFem8wdnJzS25LdTkwcUdRVUh5NVZxXzdWNUVfbXdOR2I3MFJRWko1V3dXcDJB0gHsAUFVX3lxTE5pRWstV3lrT1NlbDkyOVUyWG5rdXduQ3ZxMkJtZjItSkp3Y3JhU2poNG5DQ3ZyZV9mQlAtVG5reTZJcGpUbHlTTUpFQnNDcU9JSVlpSXFoaEJRd0g2akVZQ2Vla21veXl6WFNFTU1DbkdkTHM4TS1nd2tvdHVmLVI5YXFaVVFsWHhuWWtaNlhrYUY5YzhVZnB5R",
       "source": "The Sentinel - of this Land, for its People",
       "published_at": "2026-12-23T04:34:01Z",
+      "category": "Manipur violence",
+      "review_status": "unverified_rss_headline"
+    },
+    {
+      "title": "153 Militants Surrender in Manipur, Marking a Major Step Towards Peace - The Sentinel - of this Land, for its People",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHJqTFN6TG5fQkNJUzBBUXpZZzh1ZGxHT1M2MHdrTzFYSFJMendHZkRyZWFyVG5GVXZ0aG52UVlVRFd2aWJzVWk1VlpQZUhOT0piQzF6U1lFZnRPWXhZaVdwdkpzYXJ4UDI4cEpfd2c4aXFlcV9pVGtvaXlESmtnM3YzMjlLdkdzcWktN0IxZzZNM0RWazk1c0ZXcmZlY2FXTkFLWms5cnFNenFNQ053WWhR0gG_AUFVX3lxTE5BQllzT0lweldURTFwX1QwR1lQQW81cXd2Qm5BdzZrWlIzYmh2RE42OTk4SHFDelhlUU9zbUtRb0l2QmhNaVcwU2dHMHRoUFJpdVpuRHZYMi00Tkx3UHIzX0Vmd0x2QXBjbEh3U1lzV1c0Uy04eHpGOHB3eTBTbFZEUW8zV05YRzg2NFlnM29LcEg0eHhrdnRwQlpvZVVuWGFYWXc1alRxcGJlWGprVlJ1dTQwaE5uQjV3WUNmUkQ4?oc=5",
+      "source": "The Sentinel - of this Land, for its People",
+      "published_at": "2026-12-23T02:33:15Z",
       "category": "Manipur violence",
       "review_status": "unverified_rss_headline"
     },
@@ -132,7 +132,7 @@
     },
     {
       "title": "Manipur: 153 KCP Militants Give Up Arms; ED Uncovers Rs 783 Crore International Drug-Hawala Network - News18",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWjJyUExPQzBaeTVJOTJTeE9CODhCOFNMSFFoUzNPSWd3M003bXQxTmZiLWUtcXh2ZjRSVDI0aWREd29wTnV3cUlnOVBibTZNcmpFdVkwMHR4STBPYUUzRlBoMmd0bVJFVEdibkRyWGRxWHJucld2cU9wbUVRNG9rdXJSZlNzTFdFcXg1WDNoTXJ0TGhGc3R1ZkdNNG1mNEhtekRyZzREaGpIb2pocUJRRXRxN0p2S1ktcTdleW9uV3RYSWlWeElZdFlQWWRGT2ZNVTVoaWwxek93b1FjeWxpVnRnNmNPRXRkT3dzdzlWeGNyUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTZabWRfTnNiRGlST21QY0NBcHRHU0NfYTFmdjdscWlvcXZoa09WTWhNMHhKSXUzWEs4Y253dk5Zclo3YWFMWFpOT1o3YUM1ZDFsOWs1TTNMWkg2U0pUdHNULUVGXzVRM3hHbFZmU21PYzZFcm1MUExFYV9SdUgyQU00aFFiNjBlVW9ZcXZxNjdFUUlOX0JieGt6Y0hpVUZkeFRCVUFGUFY5UkpSOW5wZWZsUlFOVkRmRDdWai10RUhZS0ZCNzZnaWliR21xdHdXeWg2aHdJZWVSN3hRWmY4aVgyd2lvZzJnM09ic2VRREhibmtycmdV?oc=5",
       "source": "News18",
       "published_at": "2026-12-22T11:01:00Z",
       "category": "Manipur police arrest security forces",
@@ -144,6 +144,14 @@
       "source": "Organiser",
       "published_at": "2026-12-22T10:55:32Z",
       "category": "Manipur violence",
+      "review_status": "unverified_rss_headline"
+    },
+    {
+      "title": "Manipur DGP warns militant groups, miscreants against violence, extortion - The Hawk",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVjRhc1JxOFZMQi1zQlBYSkF3aFkxdDJUREZMb01jSFFsQ0J2d3BaaWZOaEkxSm11eXFIS0t1cjNkQ0xfVjA0TzlXNjFvQTBzUXptVnB5Q2RLb1FBUW96VlJhbktSdDFNNDBJSE5neFNpaFI3WlA5UkJBVTAxemFSYTkwdld2NTctVUlDcEpUWHRtUWdpRVQ4elJlLTJ3OEt3OVhaU0ZJS2YyX0RTMXZtQWQ1bl9wS3Q5MDJyMXpKRQ?oc=5",
+      "source": "The Hawk",
+      "published_at": "2026-12-22T10:44:18Z",
+      "category": "Manipur police arrest security forces",
       "review_status": "unverified_rss_headline"
     },
     {
@@ -180,10 +188,10 @@
     },
     {
       "title": "153 militants of banned Kangleipak Communist Party lay down arms in Manipur - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnZYRWVLa3RpYzY3QjBBTzY1anlNaVQydlVmMTRoTUcteF90MVNDeU5DVmkwaGtiTkQxYmVOQVlyS2JxZ2FrY0x5SmVaMmo3bXcybWwyYkQ3c1lfOVZEeG9YSERHbkFEM01OdXNfSXUyZHowcC04YmtpZjR5RXQtRWMyMExOWHZIcWM2VVY2QTR5UmFUektRNWRsRXB5eTE2dnpXTjZuUTZ1aU50TlR3VFhPUUhncWFlWWloWTJNQ2dzUdIBxwFBVV95cUxOQlZZVDIzdjJNangzU3d1N19feEhYV3duSTNvSHJfaXFZejk0MnNQYUlIZm5DbF9PdDVXVG9fa2Q1cG9GM1AyMFZOXzZOZFNpMzd6a0ZRZ0tZWkhrblJzd1M3RHh6YUE0SXFnNUpnV0FGX0lGbjY1NHVETjk0M2FYT2ZNbWtVcU92eGV5cENVX2tELU5lZjN6QlRNUmd2b3N1X19SNThBYk1EZzV2UGE3ME9DWDloU",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQlZZVDIzdjJNangzU3d1N19feEhYV3duSTNvSHJfaXFZejk0MnNQYUlIZm5DbF9PdDVXVG9fa2Q1cG9GM1AyMFZOXzZOZFNpMzd6a0ZRZ0tZWkhrblJzd1M3RHh6YUE0SXFnNUpnV0FGX0lGbjY1NHVETjk0M2FYT2ZNbWtVcU92eGV5cENVX2tELU5lZjN6QlRNUmd2b3N1X19SNThBYk1EZzV2UGE3ME9DWDloU2l1TWlCdS1HQU1DSjBNaTFZ0gHHAUFVX3lxTE5CVllUMjN2Mk1qeDNTd3U3X194SFhXd25JM29Icl9pcVl6OTQyc1BhSUhmbkNsX090NVdUb19rZDVwb0YzUDIwVk5fNk5kU2kzN3prRlFnS1laSGtuUnN3UzdEeHphQTRJcWc1SmdXQUZfSUZuNjU0dUROOTQzYVhPZk1ta1VxT3Z4ZXlwQ1Vfa0QtTmVmM3pCVE1SZ3Zvc3VfX1I1OEFiTURnNXZQYTcwT",
       "source": "India Today",
       "published_at": "2026-12-22T08:36:51Z",
-      "category": "Manipur police arrest security forces",
+      "category": "Manipur violence",
       "review_status": "unverified_rss_headline"
     },
     {
@@ -219,6 +227,14 @@
       "review_status": "unverified_rss_headline"
     },
     {
+      "title": "मणिपुर में बड़ी कामयाबी! KCP के 153 कैडरों ने किया सरेंडर, 122 हथियार भी सौंपे | Northeast News #dynamitenews #manipur #imphal #assamrifles #kcp - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiigZBVV95cUxNNzJYdVFqeVYtNnRuTUhURzBFOGJoc1NZUnlKRXdJQ0YwRVk2QzJJLTY1ckc0Qk9JQm9SU01yRWl2RVltdW9xbnpWWVl6dmk4VkNpcDE3c2d5VWQxa2tmazRNeHlCY00wSFpJXzJhVWtDWkQ3LWFWUWY3NEdZOHhURnV0UzRRSG1OMG1lX09IaVAwcHhzUjNxdlZzdmVuYXc3aGlhbEFremdHaU8tZlh0RnZ6MmxLeXBMZ1lDSWlONjNDWDVwd3hjaVRycko1aTdQaGs5WnhOMEctMjQ4WnVaazA4TG1MUkpndEpFT0hFZUpCdmpkTWIyYkF3NHo4SDVkS1FCVmF6YmpmbnVQQkxMYzdiNm1oVU1yNGw4eXplaFA2OGtMT1FpV0pmT1ZydzNHcjlONFZmYXNza2tDa3FMYnFlV0ZBOW9kSF9ZWW5JS3JySXlDZXJBMFlwMFVnLVM5d3BiZzNBdU9hVEFWZFhnNHRDc0RDMnBUTGN3c",
+      "source": "Facebook",
+      "published_at": "2026-12-22T07:25:26Z",
+      "category": "Manipur police arrest security forces",
+      "review_status": "unverified_rss_headline"
+    },
+    {
       "title": "Manipur: 153 KCP cadres surrender, lay down 122 weapons - EastMojo",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOV9Ta0s1UGhvNGVGT2dURWZDTklDNHUtdGR0MThWbVJ2Q0xuZkVfM0VIeExqSkh3dUNyb3RnaUZfbFhScnctbTA1OFVvRVdfZzlpQ1FRZTdzbmpQSWtrcVBxT19KOEM4X0xXZkphZkNybUVZX3FwYjNkQ3BiamlVNTU4d2F3dnpjMk1MczVUNGZzb1p2NDIxWldR?oc=5",
       "source": "EastMojo",
@@ -235,10 +251,10 @@
       "review_status": "unverified_rss_headline"
     },
     {
-      "title": "Manipur: BJP celebrates Advent Christmas with internally displaced families from Kangpokpi - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTNWVk5pT2tlbGROUUU2NVpqYXZSbnZheVQtVTRrRHlJVjJ5MXZXTmxwbkZYTnluSi1wam9RR0dMX1BHWmowQWNENjgycWR4dnNSOTYzVXlpaFR1NHJ2aG5yVFhqSFpua2UzMXluV0ZvUTByTlU2WlVGc0Jmektya1ppXzQzT0hUX25uZE5SU1NjYnY5emY0X3h0SFpjRlpZZjd2TkVVcTMyaFBUT1dpWEt3eWZmNGtPNmpROWYzdVBOblJpdDUwX1VpWGx4YWJmRTZCMmtmalQ1d0FpYWRXY2dQN0RKYkVHNmc?oc=5",
-      "source": "ANI News",
-      "published_at": "2026-12-22T04:37:00Z",
+      "title": "Manipur: BJP celebrates Advent Christmas with internally displaced families from Kangpokpi - https://www.indiagazette.com/",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWVDQktNUWhrYmJFUk1vczRYQTVtMmdFTVBRR3l4dXhkMnpaMWUxRzBYdnMwemNOOVlsdmZSaFRDazVYUTdKMmh1ZWdVZURuODdGa1gzNVA4eDlxbUhwNWVoSEtwcjdDZDNUQ3hSZ1FoQXhXWEl2b0x6UFVYOEszSjhUT1RjSGVxRXRyVVZQX2lYVk1kTjduejR6OHNYZkZUNEhEUFNXNXIxd0FMQmhrcHM4MFoyOTZWTllKTWxpYXZmWWVBNUJlY1pjS2I0Zw?oc=5",
+      "source": "https://www.indiagazette.com/",
+      "published_at": "2026-12-22T03:33:00Z",
       "category": "Manipur violence",
       "review_status": "unverified_rss_headline"
     },
@@ -259,19 +275,19 @@
       "review_status": "unverified_rss_headline"
     },
     {
+      "title": "Manipur's Jiribam attack: NIA arrests ninth accused in woman's killing, arson case - The Assam Tribune",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdzFhbzB1TUo4UmZVSEgxc0dNTm1iMU9nTmlNVVFTQ1EtblZjQm9rT2VNbzRQSmtRTkdIUk5yXzE4VDhTVDV0dW9Jc0xCaVh3M28teXMzY043dWlGWXNFZERJWExhTndBdm1pZEhzLXh5SVVsTnhZbGVTUEV3dGxmc3doaVM4VEJSZ3NsWDdUYTFRZEMweXU0RFNRWVFiN2VaX1dURGFsX3Q3WklIWVNGc0stQjY0RUc5Z2hJR2NrY9IBxAFBVV95cUxOSDE5VEF2ZExaczVhRUI2Zmh2cXlmR0tCdWxabzhRS1JwQzZPSWdmQTQ1N252Z1IwT3JFZ09FdVlLTUs3eUF5NlpTOHU5MEFsZU9lR05UakRpZXAtRXV6d291VFVRQS1kYWM1TW9mWEc5X0oxb2hMSXRDS2MxcS1nN3pRc2V6aVMtVkdpNmM3Nm1LRFhLU2llVkFjcHFwRHMtakFPSlNFMmFaNFFNTHFuMzNRSUFMYzBYV",
+      "source": "The Assam Tribune",
+      "published_at": "2026-12-21T10:48:27Z",
+      "category": "Manipur NIA court investigation",
+      "review_status": "unverified_rss_headline"
+    },
+    {
       "title": "Joint operations in Manipur lead to arrest of two PLA cadres, arms seizure - Northeast News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkJQUG9LdFFHUG9xSFRaa2RnTHhkdFduZUhlTV9VVmh1dWxua0FUSWJnV0pERmxiTWlwcGV2WUxwUmtySUN3UTU1YWJkdGN0OTQwYnRSMU83MjM3alg4UTY1aXgwbURNQ1lHa3FMRVcweXRveEROQW9ueEhFX3JNamw0dFh0SzVVa0NZWmgxWVNiQ1RLdjJ2aWM2NE5TOFBBWGJXaWNjV3hlUQ?oc=5",
       "source": "Northeast News",
       "published_at": "2026-12-21T09:29:57Z",
       "category": "Manipur police arrest security forces",
-      "review_status": "unverified_rss_headline"
-    },
-    {
-      "title": "Christmas Truce Broken As Kuki Shutdown Paralyzes Manipur District After Three Civilians Are Shot - The Logical Indian",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtdXBpbENWckpHOUxCeFZrRFM1RTctcVZVSFB6cUhYaFNfR2hSOUdKaFlwNncwa1hlUlE1Y2VMQjB2NHRVbF84SGJON0ZCTUJpUDRTLURzMG1TLVR2WWVRcTU5bE5FT0FuU1l3bDhNcXc?oc=5",
-      "source": "The Logical Indian",
-      "published_at": "2026-12-21T07:04:15Z",
-      "category": "Manipur violence",
       "review_status": "unverified_rss_headline"
     },
     {
@@ -287,14 +303,6 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzB5YjZ5VGhKSGYyaXhzZDVVdHloa0MxaENiNmlISEp0MWUwaG1kdTlDbjZaQUt1SGh6WmV3RFJOaGw0OEpSS0kwQjlmYmw4Y0djZ3FTb2p4U3UxcnJFblprVEV3SWphSDRsOXd2U0dXcDJKanZzTkhXMVR3R1FMVVdxSFRVQXJXZ0lMbHpFV0s2c0ZuX0tkV0lGMXpzWDVvS2tKekVkM3NiZWhyVm80c0NKODU?oc=5",
       "source": "Governance Now",
       "published_at": "2026-12-21T01:46:28Z",
-      "category": "Manipur violence",
-      "review_status": "unverified_rss_headline"
-    },
-    {
-      "title": "Violence mars Xmas peace push in Manipur: Gun attack injures three Kuki-Zo civilians - Dailyhunt",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZW43VEZfNUhlWWJ5cFZhSm9SUGo0NWZIbVhIc052Vzh5aUNjd1dBalRmVlpDWHkzVG1XWmdNWHB1OWI0cE5WMVU0OWsyVlNzVlVYekxjdkpkbVNhRXMtdmlnb1lpZlNyN1BVc1dET3daT09hVFQ2Z01aZFZDYjY2aHNfdnNYWWJIMDBKbV9yWUQ2QkZ5dUMzTnNhQUx5TnJzNUtUUWRseDhUaUU1MU12Ti1TODFZWTEwQ2o0Yll1Tmg1ck9PQ2FPaEZ4d2Zld2lVRnctWC0zZG1fWUcyemgyenl2R2ZnTkdhWXRaUDQzUi1yTWxIR1BvZUJVWWljQ1lDd1E?oc=5",
-      "source": "Dailyhunt",
-      "published_at": "2026-12-21T00:39:45Z",
       "category": "Manipur violence",
       "review_status": "unverified_rss_headline"
     },
@@ -335,7 +343,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONnBkQzZ5cHV2eGRTZE5HXzUwbFJQYjhWbkVpS0J5c1lwd3I4d1NYX0dUbS1HWW84YXJjYUc0MVk5M0VBcGNCUDRrUm9LcHhPRmlWZURLNndiUVlnaHBzVWdiQTlZaFNsT29Ga0JxR2lmLWVUOExTYXYyNGxKWXl5RjJLbnpnYW9tdVNlZ2JFcndsOENiX2xTYWd1SlBfWXBYU0pfU3pQWGRTYXlqc2F1R3lRQ0gxMHRLTWRyYXVNbWx5dFpCRnNPNDkwUlRSSG9hazNKcF9Gc0FGTENndVlEaG1qR1dVUng2Q3ZnQ0RB0gHzAUFVX3lxTE9hbWY3R0ZUYlhtQnVoelhMNnQxOGJKblZOU2VjdGhibmFqbzVfVzJIY0ZMc3RwRlZNWXFPejJOU0YwQVJha1JSRGlYYzlhNEFpV1N2aENmaGFzeGVJWnRFWnpTeElEeDRsakVkS0tmTmJuYlZUSWVEdVE3b0dsM1hXN3N0MEhxT3ZiQ",
       "source": "India Today NE",
       "published_at": "2026-12-20T13:35:26Z",
-      "category": "Manipur displaced rehabilitation relief camp",
+      "category": "Manipur violence",
       "review_status": "unverified_rss_headline"
     },
     {
@@ -379,14 +387,6 @@
       "review_status": "unverified_rss_headline"
     },
     {
-      "title": "Normal life hit in Manipur’s Kangpokpi district due to shutdown over firing incident - The Meghalayan Express",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckFSbXVvT2h6WkpUWlBycXNkN0RfQWZVZFItTGgteVVtY1lOMjJtSWRsdG84T3F3NG54Um9ac1diX2xOekZJdjlkSURHaE5mYzlkdk4xdmRBUTNkZnBVckhFRnZGa2d5bFB1ZElFYmFLdUdqUThYMGVmd2I1ekxQZHFzR0RnWEZtVkJkSzdaUUM3MWctMjEyYVMzMDQ1Q2REd2p2bW1fTXNGMHVzQnNObFk5eXAtSlNo?oc=5",
-      "source": "The Meghalayan Express",
-      "published_at": "2026-12-20T08:13:03Z",
-      "category": "Manipur violence",
-      "review_status": "unverified_rss_headline"
-    },
-    {
       "title": "Manipur security forces destroy 86 acres of illegal poppy cultivation in Chandel - India Today NE",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNHZZcWdTZ1ZBaDFaS3ZLU1l2STBuNDAwb3QtYUNDRXBrSWh2emlYRjZ5VGJpOF9MUHpRRzRRbGl4SURtMjFGRG9MeUw0X3k1ZUZZeHdwb09GeUcwazE4eWhKRXdXRWt2NFRYNV9GQVZpUXp6U1VIby1PZmg5WDZCaFFxY1JLYU1LSUcyY3YycnJ6TENQN1Z3dnBJU1YyR0JaMFQzQ09SRy1CTVRwS0NiZVRnME5jMmRVbGtBNHdiM3hLRHpPUUNITXh5ZmNybTBfb25KV1N1SDHSAd4BQVVfeXFMTnpOUmRUNWhxRW1vUU1EOFREaE9aaTFhZk5kTEJOMWU0cWRCbFI3VVNoZTl2RExLcWlGcTZkTlJTWjVNMmt2UENNQkVBQjVpakN1VV9WY3dBNVIyMTBtaHRsR0hxSU96bFROZTQwR1gtRnIxOV9PSVRzR2hSRDlmdGdNaVNua1pMaEdtTWI1ZEN3ZE1OclV4UWh6ZmJIZVBjV",
       "source": "India Today NE",
@@ -403,19 +403,11 @@
       "review_status": "unverified_rss_headline"
     },
     {
-      "title": "CoTU calls 24-hour shutdown after ambush on Kuki-Zo civilians in Manipur's Kangpokpi - India Today NE",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb3NNelpLc01aUTFuQXRySkh3MWlQdGo5Slh0Z2pXY2hraW4tb2hjMHZMaTR0bHp2UmdtLVFUYzhpMUJ4VnY1RHlfRkpfMVlxTHRaR0dJWkprNTlYOEpqQjZBeWN2LWNMVnBRYkdjQUkzTVVqM3YtZWN0dWhRWUhJRDFPYkRVVGFGV1dGakctMnFTVl9tOUx0czJaclktRW0tZ1JTNlZydmlkSHUzRXZfX1RwZmdZamxUdDl1SmNzNkVFTV9xVlZ4dERYQlRfT01OX1hPRjN3TmhLUVdE0gHiAUFVX3lxTFB2N2ZmUkxOOEhDM2VfVzh5WWQwQnRGTk1UZF9XOF9PQmZTSE93NTlyVHNlbE5HbW42eHFaN3Q2Ymk2YlVidWNKZkxvbmZmS0xwVUJKMlFaRUg5ZmEzSVd0U3JJS0lYczJuRmxHLTBXaHMzOVV5bkkzUTJlWTZBUGFob21RUEtrXy11RkFNTGdzMlVtX2JfbHNVVzhYR",
-      "source": "India Today NE",
-      "published_at": "2026-12-20T02:38:25Z",
-      "category": "Manipur police arrest security forces",
-      "review_status": "unverified_rss_headline"
-    },
-    {
       "title": "NIA steps in after ‘Kuki’ attack leaves 3 Meiteis dead in Manipur - The Tribune",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTWMtOVJWbFBDRzg3ZGk5WmREejBGRTBFQW9zbTRBNHZ4N210cmRxaXZnM09jeW5KcXNuMjdOYnY5SXpyTGJVUW55aFFUR0NjYmh2eTdmUDB0Rm9JeEdqRUNGTEhiVUc3Mld2akRVMTBzRWJHRFdFNkQzbFAwM05tdmxVTG5LYkVXV2xuWkd2bGx1RjRzRVFjQdIBnAFBVV95cUxQNlo3emdlTFZqN3p4X1FZYy00ejRScUY3NmkzOTZiRDlzTVM1SllOdDd6Q3VMX2dTRnhYTFljVzc4NF9PNzgwTnBYZHdlNEpXYTRfLTRLOENKUVFzbXpBRkE2NFhid2ZNQTJFMzVOdkVkRWJuRG1ieUEyZHN2b0tSb3N1Y1o4Z2Y5NWFrNkdReHNXT003VW9JWlpjQm4?oc=5",
       "source": "The Tribune",
       "published_at": "2026-12-19T20:05:29Z",
-      "category": "Manipur NIA court investigation",
+      "category": "Manipur violence",
       "review_status": "unverified_rss_headline"
     },
     {
@@ -459,19 +451,19 @@
       "review_status": "unverified_rss_headline"
     },
     {
-      "title": "Manipur Firing: Three Injured Near Tingpibung, Leplen And Sinakeithel Villages - Outlook India",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdjhfcUlIZnFxWm1DU1hNbElOejRMSTZsa0JZX1BLVjNTeHloOGR0ZXoyU3phNkFLMV9QQXFydjRVcTBMZWxOSUE2U2xyQnZwaF9TdGs1UEhpazRXTFBsNDNpWlBVMktFQ1NKdmxnV1R3U0tGUV9qS010b1NYZGl1T3RMa081UTNxU2NkOWR2X3FkeDkzNDcwZkFPVG11aUpJMGttdktHbmw1cEJKeFE4RGYxcVRtd1lSQXduemJDRk5pRHI5WW41Vk5EbnFPZy1h0gHeAUFVX3lxTE5vN05QSXRFTGhZZTRJTDRHZmg2bVhpNm0xT3FnNms4c1hPZlh6OE5JRHhBVlI5OGhVMEVFTzlwLS1NMXd6QjF6X2R0V1BrMFpQSkRmOWJHWjFEZ2VHTFYzWWQtWmJ2ZmdwMVQxWmlJelhjNzFUQmwtNGtuQzhvMjY0Y1dpN3VHZVhGMEZZd0JkVVVucTR3LVB2VjJlSGNBYlRMbkZoWk10b",
-      "source": "Outlook India",
-      "published_at": "2026-12-19T16:17:44Z",
-      "category": "Manipur violence",
-      "review_status": "unverified_rss_headline"
-    },
-    {
       "title": "Manipur Congress yet to decide on INDIA bloc alliance for 2027 Assembly polls - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZGlxS0VIY1RiSG1fdGgzOVJja1F1ZjRiN0k5S1ZjLUtlSUJFRWY4QlloRWhJMlRrWUZfOTNjSEQ5T0RFN180YTl6bC03VlpLMHdzMDR6U3BQVVA3cU5DRGdtWUUxV24wYTlyVUdKQU84V3ozZWtkejIyZHZyTGtJR3pTd2YzSVA3N0l2SDVubkNDT1BJSUpvc3RIRklGYmhoSl9FQ3d5SU5qX09ndUtqR2QtRDI3Z3FEUGRmVDc5RG8zNFlKc0ZCa0FkejdDQmJpLUk1ZUZVX0I2UHFUbS1FSm1jeVd0dlJwZGczWEhxZExVc1MzVlN4Y2kwcmNDaXFfTExV0gGIAkFVX3lxTE9YOGdpbDlCRlotcEFtc2EwU0VScEJsN3NPUWpHZDdLdEstcXduc2FhNzR5ekVEUWxqQWo5UnBMMmxQU1ZMMjlZT2RoTHFuOWFsQUVGUS1zeWtHQU9wZG1hN190ZUYzMWtydndGejVCWHo0OGstT",
       "source": "The Economic Times",
       "published_at": "2026-12-19T16:14:30Z",
       "category": "Manipur violence",
+      "review_status": "unverified_rss_headline"
+    },
+    {
+      "title": "Read Specialised training held at Imphal airport to combat illegal wildlife trade and trafficking - Gallinews",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX01meHdxMnZWMzVZaWJJblh6XzFaNU0zcm5Xb19xdXFoT1JZVEVfdEVnSXZRY3B0Qk1UazVLbE9paFhoTGJEazRMdzVwV1JVdnBZUjMwMFhURXM3S01sdkpMT0VfM1YzM1lxVk1ybmN0NzJMTWxXLVhOSEVqWHJxWTIzUmdWaTNnakdnNG9lYkRzcGdJRFJmWWF1WHBQT2hjYngyVS1ZZ1dhUS1tWk5iOUIzM1Vudw?oc=5",
+      "source": "Gallinews",
+      "published_at": "2026-12-19T16:10:13Z",
+      "category": "Manipur police arrest security forces",
       "review_status": "unverified_rss_headline"
     },
     {
@@ -495,6 +487,14 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWdYQ3h4NDloSThqOEFUVVdCQ2taOGZqVU51d3lOLW1XSjJlRkd5aFJEckNIRHZtUFdkWXNEWkotUUljb1pjczQzeHU3MWwxLXNkUkdocGl1ODdtOTFRZENnVEQzdi1qTXhieU5Xdk42Z0N6ZkljVUg4TWRjU0h0SVZ1U1hFdF9zVmZMeHJwLUlVVEozMzl1eHcwX1drbFJTek930gGjAUFVX3lxTFA5Z1hDeHg0OWhJOGo4QVRVV0JDa1o4ZmpVTnV3eU4tbVdKMmVGR3loUkRyQ0hEdm1QV2RZc0RaSi1RSWNvWmNzNDN4dTcxbDEtc2RSR2hwaXU4N205MVFkQ2dURDN2LWpNeGJ5Tld2TjZnQ3pmSWNVSDhNZGNTSHRJVnVTWEV0X3NWZkx4cnAtSVVUSjMzOXV4dzBfV2tsUlN6T3c?oc=5",
       "source": "Imphal Times",
       "published_at": "2026-12-19T12:58:22Z",
+      "category": "Manipur police arrest security forces",
+      "review_status": "unverified_rss_headline"
+    },
+    {
+      "title": "Assam Rifles in Manipur: Who is above whom? - Imphal Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0l0ZHdLY1YtSno4SExReTVUOElsSThRcmI1VUE0TXc1Ui1tamFzY3gwa3cyQUMtZnp6SFNLTUJPX3NQVG8xVmtJTHZ4MTRCNnF1NmpUVlFQYTVOT1NoRlhiSWxvS3hkNk5VTHdWRVpSaEVyRnQyeDN3OXp4dmRGelZQYXh2QmvSAYwBQVVfeXFMUFNodnlBYmlfZkc2THJUa25sNnQ0dm5EaEF0X0tkNjZHNzkxcWt6cmIwMmtGQ293elJZeGNVY2VCdUJVNWlVS191TVlVSmlkdU8zVmNXM0ZuckZhZ1k1YmNCX2c2ODN2WU9fQmdaMXBRbWpJcWRJZ2QtWi1hOWtpemNMLXFFZlFuZ3BRQnE?oc=5",
+      "source": "Imphal Times",
+      "published_at": "2026-12-19T12:49:14Z",
       "category": "Manipur police arrest security forces",
       "review_status": "unverified_rss_headline"
     },
@@ -526,7 +526,7 @@
       "title": "Manipur security forces destroy 30 acres of illegal poppy cultivation, three women arrested - Hindusthan Samachar English",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcE1VaXRhWFZTbWtNQk9ONWw3bkQyOE1zMWlwblFqZGdXWG45SVU3TF91ZFF0THpSbzQxZERqUVNmcmJFZlRmZWYxaFhHUm8xRzJtU1JtZVZ5RlZvUURZeWJFNkhqTFFVdGlTTXhnQlJlYjFvNE1sSzFJVHduNGlxVC1ZUEducXBpRlJwSWtIc3g?oc=5",
       "source": "Hindusthan Samachar English",
-      "published_at": "2026-12-19T07:46:06Z",
+      "published_at": "2026-12-19T07:41:01Z",
       "category": "Manipur police arrest security forces",
       "review_status": "unverified_rss_headline"
     },
@@ -619,14 +619,6 @@
       "review_status": "unverified_rss_headline"
     },
     {
-      "title": "SC extends Justice Gita Mittal panel’s tenure on Manipur violence till March 2027 - nenow.in",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWI4cTNLYmtWZzFvWW1JeFBoaGYtenUyUWZsX2lVRXRiaW8xYUJ5U1pxNWg1MUR2VUVaN1F2ODFORG1yalQxVGdwQzRyeDRtRkdYVUJCR0hLY0lCYXpuVHg0bDYzYjhMeXdzZWVrN2l0bEhJa0pjaWRydFVZMW9BUTdNd1luNkFKeDc2Zk1OS1ZNa3A0dUNBRGp3SXhXY1dseFYtU3FGcnpieklTV2E2NGtQVlNCSWVUbE1vM3lfb9IBxAFBVV95cUxNczZMcER5aUpKLW5iOHdSbjN1VktmbWtwbHdPQzMtSjJhQWpjWWpaeF9palJvYS1KejVLTm5fZjh6QVFhMHllVkZwUkNMZjBLdm9IbXlJTmpmcVROMHdGYXU5ZHhabzFvUWdjX1ZJajRHb0lKcmNkTXhnaUNRbjZib1NreWstcWpfUnUxUTlXN3AwdERNc090aHN4aThkckJneVB4bHlRREx1OXN0aEtPU2dJeDhwSDcxM",
-      "source": "nenow.in",
-      "published_at": "2026-12-18T10:16:50Z",
-      "category": "Manipur violence",
-      "review_status": "unverified_rss_headline"
-    },
-    {
       "title": "Supreme Court extends Justice Gita Mittal panel’s tenure on Manipur violence till March 2027 - India Today NE",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObFRrRTZ1Szc5UWFtckxWY2FzTTZVZjU1ZnhSZ1dqLXprQUlxb0U3MkdBd1pwbUhXZkhhZEFMMmtDSXNyMGFmVDlla290VDJQOWhPVWwyU1J3Q1BicDdMWXBLT2haR0doUkl4YndaY1lKMWVaeVRCOXh5VWZzd05GU3Q0TVVZWG13SWZmQ2g5enJLZW1NOGg5Wl9vd0ZpWkVxQkR1V3MwMjJTUjg2NlhPV2Z1ZVkweTQxRlRXU3g0YkR6aDl6eW5ET2Z4S3h4cEhBQUx4OXFHeDJuU1EtTUQ5aGo5M1Zzam_SAewBQVVfeXFMUEVYX25QT2ZINkZsTmxjanpOVHBRdFhRM1ZqME5GYXVhLU9aNUFFTUctMEM4S1ZfUzRTc3lhR0V1V3RJd1J5YmFab0xkdjhIYjJTVmVDRVd2ZDJ0NFNIZGJBSHNiRzVGaHVhbmlWaUkyd25hNVhlelhRVmdCZFE5Rk16SHo2ZjFWZ3N0LXowWkpiU",
       "source": "India Today NE",
@@ -655,7 +647,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWW80Ukx3NG53OGRTVzc4RHVPdTBRUkNPYXlObTNNa0xDclAzRy1YRUZ3eXpsSFFJaVExcXZOOG53MXFteDBqTFdJTFlmeHFXSVFMVTJ0dUVkenNCNzRka0NidHY1Q1hxdElTR3BwbVpvVlIyY1FYS2d4dURLWklHdzJ1V3p1MHEyVHp2TVFJSzZHZ18xSmw2WDBaeDl4OFFiYXhOctIBqAFBVV95cUxPdHlxMFBFZGJjNTVZeWYwVDl1YlltX2hlZ2ZmWm4tdWdCdUtVeGxzRFJGZFNSeDBldk11Wkl6My1qaE1PUld3TFNOWmt4TjVabUluZ29DY2h6RUxtaVNtbzF1WHZleFd1RHV1NVVHNXpfdFZLM1B6ekU4cE1ITmplazVhUHlTWl9oM1ozRG5MbkNOR3hhWDZzb2x2M3N2UndEYnQ2UWdnSW4?oc=5",
       "source": "The Tribune",
       "published_at": "2026-12-18T08:00:00Z",
-      "category": "Manipur NIA court investigation",
+      "category": "Manipur violence",
       "review_status": "unverified_rss_headline"
     },
     {
@@ -763,11 +755,11 @@
       "review_status": "unverified_rss_headline"
     },
     {
-      "title": "Manipur CM visits Churachandpur amid institutional shifts and border push - Organiser",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWmpuXzU3Ykg4NDJXTEowM1F2Tldxa3RwQWNLMVhQcllpVVYxd19WcGNGcl9ULTk0cmlsRGotMl8xS1VDc3NQVjBjY3kyc0FDWGM3UnVLNlphRzItREtxNVEzamlKbkJRVFRkOVBmLXg2RUhSazdreFVvY2R2bUhvTGNPS2pUaEM0UmdWRHIyZGwxbWI5bHk1YjVPa29kbWRFTTc5ZVVzbkhCZ01LQTZ1TFdKLWVPQnpYeXk3LUhyREjSAcYBQVVfeXFMUFRaaEFlczRRWlNkbWk1c1JjMzNIWXBDTVNYcFFmXzV2WFExMkRJRHM2b3UyZW12R3RkczFaakltemJGVl9GdlltaFV4aVBqUmJCVkVLRkVwN0s3UzByU2V5d3ltRDBxTVBiV3dNNGhoUkNQQWNJdjdrYW5OSDNldFh5ZzBoYTFnLWdTdmI2eVFBZm5MMXJxbFJPcHNfWmtJVGwwOENORXBieWRTeV9MTUVCRi13dHlGQ",
-      "source": "Organiser",
-      "published_at": "2026-12-17T01:33:53Z",
-      "category": "Manipur violence",
+      "title": "Manipur: Security forces arrest three insurgent cadres in separate operations - India Today NE",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDVtVlhNQUl1b0xlc2JQaTlfSU94b0ZYZWpfSFVzTnVxN1JNMlJZbGRyNk55T0lkc3Z2ZG5rLWhwdDhQM0pzcmlBcXc2VWJpM3BNQXFscHhGU0NWaGdlVWlqTkNQQnVCeUo5TU9tLUM2a3pma05Hal9Rc01OOFpOSXQxQ0FLMHVQOEpMMWl3clpZYVJ0VjNEZm9wRFR0bkFJVURsTERIbGI2blZwbnROaVFmcUp4TTZCMHdHdldVcFRnNGVkSjJhcmF4S0hHRmxMUWVv0gHYAUFVX3lxTFBtS2o1TFkxVF9tZ3VxTE9GakJDbFJjQU9jUzZMZWZoMmJWSy1ldTJ3YWtzSmZSdXRDcDgzM25CU2c5TlVLQzhCVzFMdlhXSnBzSzlwLW5KOXZ1TnplSlJwQ0lEYkVxM2x4emJwTElqVTlJanVWOFF2SFNDalc0NW05VUpMbG9fd2xUOUdlZjEtRVFCNUt1alFLX1NqVk44SjhFUHNMU",
+      "source": "India Today NE",
+      "published_at": "2026-12-17T03:01:05Z",
+      "category": "Manipur police arrest security forces",
       "review_status": "unverified_rss_headline"
     },
     {
@@ -776,46 +768,6 @@
       "source": "The Hindu",
       "published_at": "2026-12-16T19:15:00Z",
       "category": "Manipur violence",
-      "review_status": "unverified_rss_headline"
-    },
-    {
-      "title": "Assam Rifles Men Named Among Five in NIA Chargesheet Over 2024 Ambush on Ex-Manipur CM’s Advance Team - TheWire.in",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOXo1VTIyUnJuSG1rcmZzX1NaQkdVcFBtMHF2bnMzelVaVVkyZHlhVm5FVzVPWmVDdG9VR1hYSXpGRGdEeFI0dnVUX1F3bC05UjZEenRTU1o1dWpWVEhra0hxQTFXODlXZ3FNSjlrc095a0RSS25pRm9VUGRVN25oWE5CWXBBTDhZVTFDall0UGVoRExFcnhaX2stcjBocG_SAaQBQVVfeXFMUGFDQjhaTWwyVFN1Wk1MNHowN1Rwc2FFNkthQXd2Q3ZfMGlpUTA3WjBnNDNGLUtpaEhocWwxTXlHUnE3SmdicmNnZTNLVHAyMks0RFJ4VjlrcFAxQ2hZQkJwblF5Z2Fsc3V0TE5od0Q5dWUza2RFRjNqVTh4c0NJMW1VLWpGVXQzS0FnQjByV0ttdjBtVkN0eVItOWdfVWF1aGhIUXQ?oc=5",
-      "source": "TheWire.in",
-      "published_at": "2026-12-16T14:02:58Z",
-      "category": "Manipur violence",
-      "review_status": "unverified_rss_headline"
-    },
-    {
-      "title": "NIA Chargesheets 13 Accused in Three Manipur Violence Cases - Global Governance News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUC1fQWJFZERHOS1oTF9qVDZkdkJ4eFpYR1JMejZ1Y3kxN0VCYW5jcXRPc000ems5eTRGNW1IQXJESUI1aXBMT1FVbnhOUzVaM3RvTHlhLUQ3aGN1RHdfdzBfdldFTTQ0YUFnZWhGdGNMYzc5V2Y2T0dGTVh2RS1qU2lUdEg4SWZZc1VSTHdOcDZiSzdfN003Nw?oc=5",
-      "source": "Global Governance News",
-      "published_at": "2026-12-16T13:27:52Z",
-      "category": "Manipur violence",
-      "review_status": "unverified_rss_headline"
-    },
-    {
-      "title": "‘Our lives cannot be sustained with Rs. 5,000 or Rs. 10,000’: CLP leader Meghachandra - Imphal Times",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWE9NYWZLalVhSUxYS0VYREMxOHhTZ1lqMVRyZl90MVVnTTZwcV8zOV8xMV9DUlAwS0xaenRtVTBaZ0tqXzBUNHY0YkFfLUliZUFPc1lINWxBWGZVTGxqX25Del95R3dfMmJSZHBlRmxYdzcxdXFwcTNTTGh3dVFBZWVwOUc5MVJMbE80eC1KWWplbUlqR2pQbHVwQ0c2S0NyN0NJdFpiSnZYNFBqdFlqRWFR0gG3AUFVX3lxTE52bF9Nby1QRFVXNFUzblhTcVg2MzlrWUw5NXBIX1Q4dWdncGF1aHdKcFF0dGZxR3VFOUg3MlFfaUVZeVZ1V2U0ZUM3RTdQaXh3aFNTdXpzMlR0NlBMVlFFQTM1M0hVclpOV3EyQXZsOEpESXV2cDFmMW1Fa1pNaEVKWTlKQXRqbjlhSVVEalpfQmVvMHY1NVdHcmhBbnVNb1VDWUtIcnFNV2lJNTg4QUo4YzBXaEM3MA?oc=5",
-      "source": "Imphal Times",
-      "published_at": "2026-12-16T12:43:51Z",
-      "category": "Manipur displaced rehabilitation relief camp",
-      "review_status": "unverified_rss_headline"
-    },
-    {
-      "title": "NIA chargesheets two Assam Rifles personnel and three Kuki terrorists over June 2024 Manipur CM advance convoy ambush - OpIndia",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcE42aERsTjhtV1ZhVC12TzBsMm5jeDlJTmRJNUpBUG00eGpBMEU3RUFFTWV0QjU4b2Rud0lXWlNwWkJxaHdxOGYtWFZzdmRvY2dXVS02WU0zekw0aldrR2RSQmF4WFlsamtRbFJsdk9CQ1FHNmh2MFVvMUhKQVRHNVZNaUNtYlpQOGZOM00yOUJPWFJPb0Zzd08wbnZBRGV3NW9qZHh5eldCaUxxRGZ4ZjlNUFc1NlNvOERnWUNhenJWUTNKcUJJZTJMeV9JRWVGdmhDdXJZVkJQYWpfcTYzTFRWelp6V0tpOUJv?oc=5",
-      "source": "OpIndia",
-      "published_at": "2026-12-16T12:41:16Z",
-      "category": "Manipur NIA court investigation",
-      "review_status": "unverified_rss_headline"
-    },
-    {
-      "title": "Manipur: NIA Chargesheets Five, Including Three KNF-MC Cadres, Over Gun Ambush on Then Chief Minister’s Convoy - HinduPost",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxZ2MzbTVoOWg3cFhremVOdVlNY1FROTdkcVVjWV9EaFg0Nm83TGhaQWtPekhJazdVR0R5dVVxMlhRWWFOMGJFMmhPYnhQVGRJNksxMlkyMWlGYW1nLThMeFQ2ZUNQVDItLXd6RVhNczdhRFRaNWxfVWFvU0I?oc=5",
-      "source": "HinduPost",
-      "published_at": "2026-12-16T11:45:00Z",
-      "category": "Manipur NIA court investigation",
       "review_status": "unverified_rss_headline"
     }
   ],
