@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "unavailable",
   "last_checked_utc": "2026-12-29T07:42:59Z",
   "items": [
     {
@@ -806,6 +806,14 @@
   "query_count": 6,
   "successful_queries": 6,
   "failed_queries": 0,
-  "note": "Automated Google News RSS discovery. These are unverified headlines, not confirmed incidents or police alerts. Feed delays, duplicate reporting, geography errors and outages are possible.",
-  "errors": []
+  "note": "All RSS sources failed this run; retained previous checked timestamp and article leads. Data is stale until a successful fetch.",
+  "errors": [
+    "Manipur violence when:7d: HTTP Error 503: Service Unavailable",
+    "Manipur shootings clashes when:7d: HTTP Error 503: Service Unavailable",
+    "Manipur Ukhrul Kangpokpi Senapati when:7d: HTTP Error 503: Service Unavailable",
+    "Manipur police arrest security forces when:7d: HTTP Error 503: Service Unavailable",
+    "Manipur displaced rehabilitation relief camp when:7d: HTTP Error 503: Service Unavailable",
+    "Manipur NIA court investigation when:7d: HTTP Error 503: Service Unavailable"
+  ],
+  "last_attempt_utc": "2026-12-29T15:58:57Z"
 }
